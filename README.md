@@ -4,7 +4,7 @@ A simple rule-based chatbot built using Python that interacts with users through
 
 ##  Project Overview
 
-The **Basic Chatbot** is a beginner-friendly Python project developed as part of a Python internship task.
+The **Basic Chatbot** is a beginner-friendly Python project developed as part of a Python Development.
 
 The chatbot accepts user messages and responds according to predefined rules using `if-elif` conditions.
 
@@ -45,4 +45,4 @@ chatbot/
 
 **Mohammad Sajeed**
 
-This Project was developed as the part of CodeAlpha Python Programming Internship
+
